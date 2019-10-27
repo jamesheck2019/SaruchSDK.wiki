@@ -13,7 +13,7 @@
 * Upload/Download cancellation support
 
 # Functions:
-` **IAccount** `
+**`IAccount`**
 * UserInfo
 * StorageInfo
 * RenewToken
