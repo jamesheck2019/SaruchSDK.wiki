@@ -13,51 +13,57 @@
 * Upload/Download cancellation support
 
 # Functions:
-**IAccount**
-> * UserInfo
-> * StorageInfo
-> * RenewToken
-> * GetConversionSetings
-> * ChangeConversionSetings
-**IFolder**
-> * List
-> * Metadata
-> * Create
-> * Rename
-> * Delete
-> * Move
-> * MoveMultiple
-> * DeleteMultiple
-**IShare**
-> * Privacy
-> * Monetize
-> * PrivacyMultiple
-> * MonetizeMultiple
-**ISubtitles**
-> * Upload
-> * Metadata
-> * Metadata2
-> * Delete
-**IThumbnail**
-> * SetImg
-> * Delete
-> * GetImg
-**IVideo**
-> * GetDownloadUrl
-> * Download
-> * UploadLocal
-> * UploadRemote
-> * UploadRemoteQueue
-> * UploadRemoteSearch
-> * UploadRemoteStatus
-> * UploadRemoteDelete
-> * UploadRemoteClear
-> * Rename
-> * Move
-> * Delete
-> * MoveMultiple
-> * DeleteMultiple
-> * Search
+`**IAccount**`
+* UserInfo
+* StorageInfo
+* RenewToken
+* GetConversionSetings
+* ChangeConversionSetings
+
+`**IFolder**`
+* List
+* Metadata
+* Create
+* Rename
+* Delete
+* Move
+* MoveMultiple
+* DeleteMultiple
+
+`**IShare**`
+* Privacy
+* Monetize
+* PrivacyMultiple
+* MonetizeMultiple
+
+`**ISubtitles**`
+* Upload
+* Metadata
+* Metadata2
+* Delete
+
+`**IThumbnail**`
+* SetImg
+* Delete
+* GetImg
+
+`**IVideo**`
+* GetDownloadUrl
+* Download
+* UploadLocal
+* UploadRemote
+* UploadRemoteQueue
+* UploadRemoteSearch
+* UploadRemoteStatus
+* UploadRemoteDelete
+* UploadRemoteClear
+* Rename
+* Move
+* Delete
+* MoveMultiple
+* DeleteMultiple
+* Search
+
 
 
 
