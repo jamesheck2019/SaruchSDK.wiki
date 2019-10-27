@@ -20,7 +20,7 @@
 * GetConversionSetings
 * ChangeConversionSetings
 
-`**IFolder**`
+**`IFolder`**
 * List
 * Metadata
 * Create
@@ -30,24 +30,24 @@
 * MoveMultiple
 * DeleteMultiple
 
-`**IShare**`
+**`IShare`**
 * Privacy
 * Monetize
 * PrivacyMultiple
 * MonetizeMultiple
 
-`**ISubtitles**`
+**`ISubtitles`**
 * Upload
 * Metadata
 * Metadata2
 * Delete
 
-`**IThumbnail**`
+**`IThumbnail`**
 * SetImg
 * Delete
 * GetImg
 
-`**IVideo**`
+**`IVideo`**
 * GetDownloadUrl
 * Download
 * UploadLocal
