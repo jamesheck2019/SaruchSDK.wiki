@@ -13,13 +13,13 @@
 * Upload/Download cancellation support
 
 # Functions:
-**IAccount**
+> **IAccount**
 * UserInfo
 * StorageInfo
 * RenewToken
 * GetConversionSetings
 * ChangeConversionSetings
-**IFolder**
+> **IFolder**
 * List
 * Metadata
 * Create
