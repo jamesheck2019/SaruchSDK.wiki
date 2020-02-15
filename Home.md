@@ -41,25 +41,28 @@
 1. Delete
 
 **Subtitles**
-Clear
-Upload
-Metadatas
-Metadata
-Delete
+1. Clear
+1. Upload
+1. Metadatas
+1. Metadata
+1. Delete
 
 **Video**
-GetDownloadUrl
-Download
-Category
-Rename
-Move
-Delete
-Search
-Privacy
-Monetize
-ThumbnailSet
-ThumbnailDelete
+1. GetDownloadUrl
+1. Download
+1. Category
+1. Rename
+1. Move
+1. Delete
+1. Search
+1. Privacy
+1. Monetize
+1. ThumbnailSet
+1. ThumbnailDelete
 
+
+# CodeMap:
+![codemap](https://i.postimg.cc/0QLF0L4V/sa-codemap.png)
 
 
 # Code simple:
