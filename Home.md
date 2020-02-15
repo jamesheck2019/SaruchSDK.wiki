@@ -12,30 +12,42 @@
 * Proxy Support
 * Upload/Download cancellation support
 
-# Functions:
-UserInfo
-StorageInfo
-RenewToken
-GetConversionSettings
-ChangeConversionSettings
-List
-Metadata
-Create
-Rename
-Delete
-Move
-UploadLocalVideo
-UploadRemoteVideo
-Queue
-Search
-Status
-Delete
+# List of functions:
+**Authentication**
+1. OneHourToken
+1. SignUp
+
+**Account**
+1. UserInfo
+1. StorageInfo
+1. RenewToken
+1. GetConversionSettings
+1. ChangeConversionSettings
+
+**Folder**
+1. List
+1. Metadata
+1. Create
+1. Rename
+1. Delete
+1. Move
+1. UploadLocalVideo
+1. UploadRemoteVideo
+
+**RemoteUpload**
+1. Queue
+1. Search
+1. Status
+1. Delete
+
+**Subtitles**
 Clear
 Upload
 Metadatas
 Metadata
 Delete
-get_Subtitles
+
+**Video**
 GetDownloadUrl
 Download
 Category
@@ -47,8 +59,6 @@ Privacy
 Monetize
 ThumbnailSet
 ThumbnailDelete
-
-
 
 
 
